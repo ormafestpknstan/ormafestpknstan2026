@@ -226,12 +226,12 @@ if (btnToggleFil && filDetail) {
       filDetail.removeAttribute("hidden");
       btnToggleFil.classList.add("expanded");
       btnToggleFil.setAttribute("aria-expanded", "true");
-      if (txtToggleFil) txtToggleFil.textContent = "Tutup Detail Filosofi Tema";
+      if (txtToggleFil) txtToggleFil.textContent = "Tutup Makna Filosofi Tema";
     } else {
       filDetail.setAttribute("hidden", "");
       btnToggleFil.classList.remove("expanded");
       btnToggleFil.setAttribute("aria-expanded", "false");
-      if (txtToggleFil) txtToggleFil.textContent = "Buka Detail Filosofi Tema";
+      if (txtToggleFil) txtToggleFil.textContent = "Buka Makna Filosofi Tema";
     }
   };
 }
@@ -310,10 +310,27 @@ const allBtn = $("#all"); if (allBtn) allBtn.onclick = () => { all = true; act =
 renderFinder();
 
 // ================== MAPS / DENAH ==================
-const ZF = '<svg viewBox="0 0 560 520" role="img" aria-label="Acuan zona OrmaFair"><g font-family="Nunito" font-weight="800" font-size="13" text-anchor="middle"><rect x="150" y="20" width="260" height="90" rx="8" fill="#b79cf0"/><text x="280" y="62">ZONA KEAHLIAN KHUSUS</text><text x="280" y="80" font-weight="600">16 ormawa</text><rect x="20" y="130" width="100" height="260" rx="8" fill="#ee5d7f"/><text x="70" y="250">MANAJERIAL</text><text x="70" y="268">&amp; AKADEMIK</text><text x="70" y="286" font-weight="600">14 ormawa</text><rect x="150" y="130" width="260" height="260" rx="8" fill="#f4b3b0"/><text x="280" y="262">STUDENT CENTER</text><rect x="440" y="130" width="100" height="260" rx="8" fill="#f2c27e"/><text x="490" y="258">ZONA SENI</text><text x="490" y="276" font-weight="600">8 ormawa</text><rect x="150" y="410" width="260" height="90" rx="8" fill="#86b6e8"/><text x="280" y="452">ZONA OLAHRAGA</text><text x="280" y="470" font-weight="600">15 ormawa</text></g><g fill="none" stroke="#16254a" stroke-width="3" stroke-linecap="round"><path d="M60 110V70q0-20 25-20h35m-12-12 12 12-12 12"/><path d="M430 50h50q20 0 20 20v40m-12-10 12 10 12-10"/><path d="M500 410v40q0 20-20 20h-40m10-12-10 12 10 12"/><path d="M130 470H90q-20 0-20-20v-40m-12 10 12-10 12 10"/></g></svg>';
 const MP = {
-  ormafair: ["OrmaFair", ZF, ""],
-  ormaexplore: ["OrmaExplore", '<div>Denah kampus STAN beserta venue tiap ormawa akan tampil di sini.</div>', "Denah OrmaExplore akan menyusul dari panitia."]
+  ormafair: [
+    "OrmaFair",
+    `<div class="map-placeholder">
+      <div class="mph-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+      <h3>Denah OrmaFair</h3>
+      <span class="badge-status" style="background:#2c7bb6;margin:4px 0">Desain Menyusul</span>
+      <p>Denah tata letak stan ormawa untuk OrmaFair akan segera dirilis oleh panitia.</p>
+    </div>`,
+    ""
+  ],
+  ormaexplore: [
+    "OrmaExplore",
+    `<div class="map-placeholder">
+      <div class="mph-icon"><svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
+      <h3>Denah OrmaExplore</h3>
+      <span class="badge-status" style="background:#2f9aa3;margin:4px 0">Desain Menyusul</span>
+      <p>Denah lokasi ruangan dan venue mini class ormawa akan segera dirilis oleh panitia.</p>
+    </div>`,
+    ""
+  ]
 };
 let mk = "ormafair";
 function rm() {
@@ -512,12 +529,12 @@ function updateAuthUI() {
     if (pUser) pUser.style.display = "none";
 
     if (uhStatus) {
-      uhStatus.innerHTML = `<button class="btn-auth-nav" id="btn-hdr-login">Login Maba</button>`;
+      uhStatus.innerHTML = `<button class="btn-auth-nav" id="btn-hdr-login">Login</button>`;
       const bLogin = $("#btn-hdr-login");
       if (bLogin) bLogin.onclick = () => openLoginModal();
     }
     if (navAuth) {
-      navAuth.innerHTML = `<button class="btn-auth-nav" id="btn-nav-login">Login Maba</button>`;
+      navAuth.innerHTML = `<button class="btn-auth-nav" id="btn-nav-login">Login</button>`;
       const bNavLogin = $("#btn-nav-login");
       if (bNavLogin) bNavLogin.onclick = () => openLoginModal();
     }
