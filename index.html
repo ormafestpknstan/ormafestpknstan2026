@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ormafest 2026 · Ormawa Festival PKN STAN</title>
+<meta name="description" content="Kenali 53 ormawa PKN STAN, jadwal Ormafest 2026, passport interaktif, dan denah OrmaFair serta OrmaExplore.">
+<meta name="theme-color" content="#1f3a6e">
+<link rel="icon" href="logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,700;1,9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Library QR Code Scanner untuk Kamera -->
+<script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+<div id="ld"><span>Ormafest</span></div>
+
+<header id="hd">
+ <a class="br" href="#cover"><span class="lg" id="lgo"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg></span><span><b>Ormafest 2026</b><small>Ormawa Festival</small></span></a>
+ <div class="hd-right">
+  <div id="user-header-status" class="uh-box"></div>
+  <button id="hb" aria-label="Buka menu" aria-expanded="false"><i></i><i></i></button>
+ </div>
+ <nav id="nv" aria-label="Navigasi utama">
+  <a href="#beranda" style="--i:0">Beranda</a>
+  <a href="#timeline" style="--i:1">Timeline</a>
+  <a href="#ormafinder" style="--i:2">OrmaFinder</a>
+  <a href="#maps" style="--i:3">Maps</a>
+  <a href="#passport" style="--i:4">Passport</a>
+  <div id="nav-auth-slot"></div>
+ </nav>
+</header>
+
+<main>
+<section id="cover" class="dk" aria-label="Cover">
+ <div id="cvbg" data-s=".3" aria-hidden="true"></div>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="sun"></g></defs></svg>
+ <div class="ct"><div class="cb" id="lgc"></div><div class="sc">Ormafest</div><div class="yr">2026</div><p>Kenali · Jelajahi · Bergabung</p></div>
+ <a class="hint" href="#beranda">Let’s find out!</a>
+</section>
+
+<section id="beranda" class="sk" data-bg="sky"><div class="w ab">
+ <div class="pn rv"><span class="hd">halo, maba/miba!</span><h2>Apa itu <em>Ormafest</em>?</h2>
+  <p>Ormawa Festival (Ormafest) 2026 merupakan program kerja BEM di bawah Kementerian Kepemudaan yang berfokus pada pengenalan terpusat organisasi kemahasiswaan dan Unit Kegiatan Mahasiswa (UKM) di PKN STAN, khususnya bagi mahasiswa baru.</p>
+  <p>Melalui Ormafest, mahasiswa baru memperoleh gambaran awal mengenai berbagai organisasi yang ada sebagai bekal sebelum terlibat lebih lanjut, baik melalui keanggotaan, kelas terbuka, maupun kegiatan pengembangan lainnya.</p></div>
+
+ <div class="fl rv" style="transition-delay:.2s">
+  <span class="hd">Filosofi tema</span>
+  <h3>“Eternal Rhapsody”</h3>
+  <p class="fl-teaser">Harmoni tanpa akhir, tempat setiap momen, emosi, dan pengalaman menyatu menjadi karya yang utuh dan terus bertumbuh tanpa batas.</p>
+  
+  <!-- Tombol pembungkus filosofi tema sesuai permintaan poin 6 -->
+  <button class="btn btn-fl" id="btn-toggle-filosofi" type="button" aria-expanded="false">
+   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+   <span id="txt-toggle-filosofi">Buka Detail Filosofi Tema</span>
+  </button>
+
+  <div id="filosofi-detail" class="fl-drawer" hidden>
+   <p>Harmoni tanpa akhir, tempat setiap momen, emosi, dan pengalaman menyatu jadi satu kesatuan yang hidup. Seperti rhapsody dalam musik yang bebas dan penuh dinamika, tema ini memadukan keindahan, kekacauan, dan proses yang terus berjalan.</p>
+   <p>Dalam seni, hidup ibarat kanvas yang selalu berubah. Setiap goresan, entah kuat, samar, rapi, atau berantakan, punya perannya untuk membentuk karya yang utuh. Tidak ada yang sia-sia, karena semuanya berkontribusi dalam proses menjadi.</p>
+   <p>Terinspirasi karya emosional Vincent van Gogh, tema ini menekankan bahwa keindahan tidak selalu lahir dari kesempurnaan, tetapi dari kejujuran berekspresi dan keberanian menjadi diri sendiri.</p>
+   <p>Ormafest 2026 diharapkan jadi ruang bagi setiap individu dan organisasi untuk mengekspresikan warna, cerita, dan identitasnya. Perbedaan tidak dipisahkan, melainkan dirangkai jadi harmoni utuh yang terus hidup dan berkembang tanpa batas.</p>
+   <figure><img id="rf" alt="Ilustrasi Vincent van Gogh bermain biola di tengah ladang bunga matahari"></figure>
+  </div>
+ </div>
+</div></section>
+
+<section id="timeline" class="lt" data-bg="wheat"><div class="w">
+ <div class="rv sh"><span class="hd">Catat tanggalnya</span><h2>Dua hari, <em>empat</em> kegiatan</h2></div>
+ <div class="tl" id="tl"><i id="ln"></i></div>
+</div></section>
+
+<section id="ormafinder" class="dk" data-bg="night"><div class="w">
+ <div class="rv sh"><span class="hd">Temukan ormawa yang sesuai minatmu</span><h2><em>OrmaFinder</em></h2><p class="lead">Ada <b>53 ormawa dan UKM</b> dalam <b>4 kategori</b> yang selaras dengan 4 zona OrmaFair. Setiap ormawa memiliki kode unik booth masing-masing.</p></div>
+ <label class="sr"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Cari nama ormawa atau kode booth (misal: STAPALA, O2615, SMC)" autocomplete="off" aria-label="Cari nama ormawa"></label>
+ <div class="tabs" id="tabs" role="tablist"></div>
+ <div class="es" id="es"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><h3>Pilih kategori terlebih dahulu</h3><p>Ketuk salah satu kategori di atas untuk membaca deskripsinya dan melihat daftar ormawa di dalamnya.</p><button class="btn" id="all">Tampilkan semua 53 ormawa</button></div>
+ <p class="dsc" id="dsc"></p><p class="ct2" id="cnt"></p><div class="og" id="og"></div>
+</div></section>
+
+<section id="maps" class="lt" data-bg="blue"><div class="w">
+ <div class="rv sh"><span class="hd">Panduan lokasi</span><h2>Denah <em>lokasi</em></h2><p class="lead">Tersedia dua denah, untuk OrmaFair dan OrmaExplore. Klik gambar untuk memperbesar.</p></div>
+ <div class="mt" id="mt"></div><div class="mp" id="mp"></div><p class="cap" id="mc2"></p>
+</div></section>
+
+<section id="passport" class="sk" data-bg="sky"><div class="w">
+ <div class="rv sh">
+  <span class="hd">Passport Maba Ormafest 2026</span>
+  <h2>Passport &amp; <em>Leaderboard</em></h2>
+  <p class="lead">Kunjungi booth ormawa, scan QR code unik di booth, dan kumpulkan stempel kunjungan sebanyak-banyaknya di passport-mu!</p>
+ </div>
+
+ <!-- KONDISI 1: Belum Login -->
+ <div id="passport-guest" class="cd pass-login-gate" style="margin-top:24px">
+  <div class="pl-icon">
+   <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+  </div>
+  <h3>Login Akun Maba</h3>
+  <p>Silakan login terlebih dahulu untuk mengakses passport pribadi, memindai QR code booth ormawa, dan melihat posisimu di leaderboard.</p>
+  <form id="form-login" class="form-grid">
+   <div class="f-group">
+    <label for="login-nim">NIM Mahasiswa Baru</label>
+    <input id="login-nim" type="text" inputmode="numeric" placeholder="Contoh: 233040001" required autocomplete="username">
+   </div>
+   <div class="f-group">
+    <label for="login-pass">Tanggal Lahir (Password)</label>
+    <input id="login-pass" type="text" placeholder="Format: yyyy/mm/dd (contoh: 2007/08/17)" required autocomplete="current-password">
+   </div>
+   <button class="btn" type="submit">Masuk ke Passport</button>
+  </form>
+  <div id="login-msg" class="form-msg" aria-live="polite"></div>
+  <div class="login-tip">
+   <small>💡 <b>Petunjuk:</b> Masukkan NIM dan tanggal lahirmu dengan format tahun/bulan/hari (<code>yyyy/mm/dd</code>).</small>
+  </div>
+ </div>
+
+ <!-- KONDISI 2: Sudah Login -->
+ <div id="passport-user" style="display:none;margin-top:24px">
+  
+  <!-- Banner Mahasiswa & Kontrol Utama -->
+  <div class="user-hero-bar">
+   <div class="uh-info">
+    <div class="uh-avatar" id="pass-avatar">MB</div>
+    <div>
+     <div class="uh-name" id="pass-user-name">Nama Mahasiswa</div>
+     <div class="uh-nim">NIM: <span id="pass-user-nim">00000000</span> · <span id="pass-status-badge" class="badge-status">Mahasiswa Baru</span></div>
+    </div>
+   </div>
+   <div class="uh-actions">
+    <button class="btn btn-scan" id="btn-open-scanner" type="button">
+     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="10" height="10" rx="1"/></svg>
+     Scan QR Booth
+    </button>
+    <button class="btn o btn-sm" id="btn-logout-main" type="button">Keluar</button>
+   </div>
+  </div>
+
+  <!-- Buku Passport Sesuai Template Gambar (OrmaFair 4x4 & OrmaExplore 1x4 + Favorit) -->
+  <div class="passport-book-wrap">
+   <div class="passport-book">
+    
+    <!-- Halaman Kiri: ORMAFAIR -->
+    <div class="p-page page-left">
+     <div class="p-page-head">
+      <h3 class="p-title-fair">
+       <span style="color:#d9653b">O</span><span style="color:#f2913d">R</span><span style="color:#3e88c7">M</span><span style="color:#f5c23d">A</span><span style="color:#2f9aa3">F</span><span style="color:#48a04b">A</span><span style="color:#cf3a62">I</span><span style="color:#9e3d24">R</span>
+      </h3>
+      <span class="p-sub-count"><b id="count-fair">0</b> dari 53 Booth Terkumpul</span>
+     </div>
+
+     <!-- 16 Kotak Stempel Grid 4x4 Sesuai Template -->
+     <div class="stamp-grid-16" id="stamp-grid-fair">
+      <!-- 16 slots akan diisi oleh javascript -->
+     </div>
+
+     <div class="p-page-foot">
+      <button class="btn-subtle" id="btn-toggle-all-stamps" type="button">
+       <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+       <span>Lihat Daftar Seluruh 53 Booth</span>
+      </button>
+     </div>
+    </div>
+
+    <!-- Garis Tengah / Jahitan Buku Paspor -->
+    <div class="p-spine"></div>
+
+    <!-- Halaman Kanan: ORMA EXPLORE & FAVORIT -->
+    <div class="p-page page-right">
+     <div class="p-page-head">
+      <h3 class="p-title-explore">
+       <span style="color:#d9653b">O</span><span style="color:#f2913d">R</span><span style="color:#3e88c7">M</span><span style="color:#f5c23d">A</span>
+       <span class="sp-gap"></span>
+       <span style="color:#a7c844">E</span><span style="color:#48a04b">X</span><span style="color:#b32f2f">P</span><span style="color:#2f8fd0">L</span><span style="color:#cf3a62">O</span><span style="color:#cf3a62">R</span><span style="color:#9e3d24">E</span>
+      </h3>
+      <span class="p-sub-count">4 Sesi Ormawa Pilihanmu</span>
+     </div>
+
+     <!-- 4 Kotak Stempel OrmaExplore Sesuai Template -->
+     <div class="stamp-grid-4" id="stamp-grid-explore">
+      <!-- 4 slots akan diisi oleh javascript -->
+     </div>
+
+     <!-- Bagian Favorite Booth & Favorite Ormawa Sesuai Template -->
+     <div class="p-favorites-box">
+      <div class="fav-row">
+       <label for="fav-booth">Favorite Booth:</label>
+       <select id="fav-booth" class="fav-select">
+        <option value="">-- Pilih Booth Terfavorit --</option>
+       </select>
+      </div>
+      <div class="fav-row">
+       <label for="fav-ormawa">Favorite Ormawa:</label>
+       <select id="fav-ormawa" class="fav-select">
+        <option value="">-- Pilih Ormawa Terfavorit --</option>
+       </select>
+      </div>
+      <div class="fav-btn-wrap">
+       <button class="btn btn-sm" id="btn-save-fav" type="button">Simpan Pilihan</button>
+       <span id="fav-status" class="fav-status-text"></span>
+      </div>
+     </div>
+    </div>
+
+   </div>
+  </div>
+
+  <!-- Modal / Drawer Riwayat Seluruh 53 Booth -->
+  <div id="all-stamps-panel" class="all-stamps-box" hidden>
+   <div class="as-head">
+    <h4>Daftar Lengkap 53 Booth Ormawa</h4>
+    <button id="btn-close-all-stamps" class="btn o btn-sm" type="button">Tutup</button>
+   </div>
+   <div class="as-grid" id="all-stamps-list"></div>
+  </div>
+
+  <!-- LEADERBOARD REALTIME SESUAI POIN 4 -->
+  <div class="cd leaderboard-card" style="margin-top:28px">
+   <div class="lb-header-wrap">
+    <div>
+     <span class="hd">Kompetisi Kunjungan Booth</span>
+     <h3>Leaderboard Maba Teraktif</h3>
+     <p>Peringkat ditentukan dari <b>jumlah kunjungan booth</b> terbanyak. Jika ada yang sama, peringkat diurutkan berdasarkan <b>waktu tercepat</b>!</p>
+    </div>
+    <button class="btn o btn-sm" id="btn-refresh-lb" type="button">
+     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+     Perbarui
+    </button>
+   </div>
+
+   <!-- Podium Top 3 -->
+   <div class="pd" id="pd"></div>
+
+   <!-- Tabel Peringkat Top 10 Lengkap dengan Timestamp -->
+   <div class="lb-table-wrap">
+    <table class="lb-table">
+     <thead>
+      <tr>
+       <th style="width:60px">Rank</th>
+       <th>Nama Maba</th>
+       <th style="width:110px;text-align:center">Kunjungan</th>
+       <th style="width:140px;text-align:right">Waktu Terakhir</th>
+      </tr>
+     </thead>
+     <tbody id="lb-table-body">
+      <!-- Data leaderboard akan dimasukkan lewat JS -->
+     </tbody>
+    </table>
+   </div>
+   <div class="lbf">
+    <small id="lbu">Memuat leaderboard…</small>
+    <small id="lb-my-pos">Posisimu: -</small>
+   </div>
+  </div>
+
+ </div>
+
+</div></section>
+</main>
+
+<!-- MODAL KAMERA SCANNER QR BOOTH -->
+<div id="scanner-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sc-title" hidden>
+ <div class="modal-box scanner-box">
+  <div class="modal-header">
+   <h3 id="modal-sc-title">Scan QR Booth Ormawa</h3>
+   <button class="btn-close" id="btn-close-scanner" aria-label="Tutup pemindai">&times;</button>
+  </div>
+  <div class="modal-body">
+   <p class="sc-instruct">Arahkan kamera ke QR Code yang terpajang di booth ormawa.</p>
+   
+   <div id="qr-reader" class="qr-viewport"></div>
+   <div id="scanner-feedback" class="sc-feedback" aria-live="polite"></div>
+
+   <!-- Input Manual Fallback jika kamera bermasalah -->
+   <div class="manual-input-box">
+    <span class="manual-sep">atau masukkan kode booth manual</span>
+    <form id="form-manual-code" class="form-manual">
+     <input id="input-manual-code" type="text" placeholder="Contoh: O2601" maxlength="6" autocomplete="off">
+     <button class="btn btn-sm" type="submit">Submit Kode</button>
+    </form>
+   </div>
+  </div>
+ </div>
+</div>
+
+<!-- MODAL LOGIN MABA (Jika diklik dari Header Nav) -->
+<div id="login-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-lg-title" hidden>
+ <div class="modal-box login-modal-box">
+  <div class="modal-header">
+   <h3 id="modal-lg-title">Login Akun Maba</h3>
+   <button class="btn-close" id="btn-close-login" aria-label="Tutup login">&times;</button>
+  </div>
+  <div class="modal-body">
+   <form id="form-modal-login" class="form-grid">
+    <div class="f-group">
+     <label for="modal-login-nim">NIM Mahasiswa Baru</label>
+     <input id="modal-login-nim" type="text" inputmode="numeric" placeholder="Contoh: 233040001" required>
+    </div>
+    <div class="f-group">
+     <label for="modal-login-pass">Tanggal Lahir (Password)</label>
+     <input id="modal-login-pass" type="text" placeholder="yyyy/mm/dd (contoh: 2007/08/17)" required>
+    </div>
+    <button class="btn" type="submit">Masuk</button>
+   </form>
+   <div id="modal-login-msg" class="form-msg" aria-live="polite"></div>
+  </div>
+ </div>
+</div>
+
+<footer id="kontak" data-bg="field">
+ <div class="fb" id="lgf"></div><div class="sc">Ormafest 2026</div><div class="hi">One Last Stroke Then Let The Colors Flow</div>
+ <div class="so">
+  <a href="https://wa.me/6282155764105" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg class="ln" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 0 0-8.1 14.4L2.6 21.4l4.6-1.2A9.5 9.5 0 1 0 12 2.5z"/><path d="M9 7.8c.4 0 .7 0 .9.5l.7 1.7c.1.3 0 .5-.2.7l-.6.7c.7 1.3 1.7 2.2 3 2.8l.8-.9c.2-.2.4-.2.6-.1l1.7.9c.3.2.3.5.2.8-.4 1.1-1.5 1.5-2.6 1.2-2.7-.9-4.6-2.8-5.4-5.3-.3-1 0-2 .9-2.3z" fill="currentColor" stroke="none"/></svg></a>
+  <a href="https://instagram.com/ormafest" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ln" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+  <a href="https://www.tiktok.com/@ormafest?_r=1&amp;_t=ZS-9B8n5DHa63a" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.1 6.1 0 1 0 5.2 6V8.6a7.4 7.4 0 0 0 4.3 1.4V6.8A4.3 4.3 0 0 1 16.6 2z"/></svg></a>
+  <a aria-disabled="true" aria-label="YouTube (segera hadir)"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2C.5 9.1.5 12 .5 12s0 2.9.5 4.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.8 15.4V8.6l5.9 3.4z"/></svg></a>
+ </div>
+ <small>© 2026 Ormawa Festival · Kementerian Kepemudaan BEM PKN STAN</small>
+</footer>
+
+<div id="md" role="dialog" aria-modal="true"><div class="mc" id="mc"></div></div>
+
+<script src="accounts.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
