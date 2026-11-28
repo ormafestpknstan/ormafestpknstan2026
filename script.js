@@ -15,7 +15,7 @@ const IMG_COVER = "img/cover.jpg";
 const IMG_FIL = "img/rhapsody.jpg";
 const LOGO = {};  // {"Nama Ormawa":"logo/ormawa/xxx.png"}
 const VIDEO = {}; // {"Nama Ormawa":"https://youtu.be/..."}
-const API = "https://script.google.com/macros/s/AKfycbyXLSI8b5N-U9UE7ciNspQmSpIMAt_4mH-77E0b29tM2te1lYktgTCw-1MqmbdAB2QU/exec";   // URL Google Apps Script Web App (/exec). Kosong = Mode Demo Otomatis
+const API = "";   // URL Google Apps Script Web App (/exec). Kosong = Mode Demo Otomatis
 const FORM_EXPLORE = "";
 const TOTAL_BOOTH = 53;
 const SESI = { 1: "08.00–09.00", 2: "09.25–10.25", 3: "10.50–11.50", 4: "13.35–14.35" };
